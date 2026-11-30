@@ -68,8 +68,12 @@
   features are used, and is not linked to any personal identity. Our
   Analytics configuration explicitly disables collection of the device's
   Advertising ID and disables ad personalization signals — this data is
-  never used for advertising. Crash and analytics reporting is disabled
-  in development/debug builds and only active in the released version of
+  never used for advertising. To do this, Firebase and RevenueCat each
+  assign your device an anonymous installation identifier — not your
+  name, email, or any other personally identifying information — used
+  solely to correlate app events and your purchase entitlement on this
+  specific device. Crash and analytics reporting is disabled in
+  development/debug builds and only active in the released version of
   the app.
 </p>
 
